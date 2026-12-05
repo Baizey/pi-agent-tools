@@ -1,5 +1,7 @@
 # pi-agent-tools
 
+This is considered dead and/or deprecated, see https://github.com/Baizey/pi.lot for the continuation (in spirit)
+
 Policy-aware local tools for [Pi](https://github.com/earendil-works/pi-coding-agent): filesystem operations, shell approvals, code execution, web lookup, policy introspection, scoped subagents, and a bundled theme.
 
 > This package runs inside Pi as an extension. It is designed for safer agent workflows, but it is **not** an OS sandbox. Review the source and use conservative policies for untrusted workspaces.
